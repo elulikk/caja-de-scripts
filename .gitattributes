@@ -1,0 +1,4 @@
+# Los scripts se guardan byte por byte (CRLF y BOM incluidos): un .bat con LF se rompe.
+*.bat -text
+*.reg -text
+*.py -text
