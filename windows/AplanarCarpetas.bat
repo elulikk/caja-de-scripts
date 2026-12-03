@@ -44,7 +44,8 @@ echo.
 for /f "delims=" %%d in ('dir /ad /b /s ^| sort /r') do (
     :: 'rd' solo borrara la carpeta si esta vacia
     rd "%%d" 2>nul
-    if not errorlevel 1 (
+    :: rd no marca error si la carpeta tiene archivos: se mira si de verdad desaparecio
+    if not exist "%%d\" (
         echo Carpeta vacia eliminada: "%%~pd%%~nd"
     )
 )

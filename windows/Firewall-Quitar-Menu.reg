@@ -1,0 +1,6 @@
+﻿Windows Registry Editor Version 5.00
+
+; Saca del clic derecho de los .exe el menu "Windows Defender Firewall".
+; No borra las reglas que ya se hayan creado con el.
+
+[-HKEY_CLASSES_ROOT\exefile\shell\Firewall]
